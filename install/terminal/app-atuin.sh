@@ -24,6 +24,3 @@ export PATH
 installed_cmd="$(command -v atuin)"
 installed_ver="$(atuin --version)"
 echolog "Installed ${installed_cmd} ${installed_ver}"
-
-echolog "Installing bash-preexec"
-curl https://raw.githubusercontent.com/rcaloras/bash-preexec/master/bash-preexec.sh -o ~/.bash-preexec.sh
