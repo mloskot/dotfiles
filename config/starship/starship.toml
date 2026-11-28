@@ -14,6 +14,7 @@ $env_var\
 $mise\
 [](fg:yellow bg:green)\
 $git_branch\
+$git_commit\
 $git_status\
 [](fg:green bg:teal)\
 $c\
@@ -138,9 +139,17 @@ healthy_symbol = ""
 unhealthy_symbol = ""
 
 [git_branch]
-format = '[[ $symbol $branch ](fg:base bg:green)]($style)'
+format = '[[ $symbol $branch](fg:base bg:green)]($style)'
 style = "bg:teal"
 symbol = ""
+
+[git_commit]
+format = '[[ $hash $tag_symbol$tag](fg:base bg:green)]($style)'
+style = "bg:teal"
+commit_hash_length = 4
+only_detached = false
+tag_disabled = false
+tag_symbol = "" # "󱍻"
 
 [git_status]
 format = '[[($all_status$ahead_behind )](fg:base bg:green)]($style)'
