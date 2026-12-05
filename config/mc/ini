@@ -84,10 +84,11 @@ editor_filesize_threshold=64M
 editor_stop_format_chars=-+*\\,.;:&>
 mcview_eof=
 skin=catppuccin
+shell_directory_timeout=900
 
 [Layout]
 output_lines=0
-left_panel_size=74
+left_panel_size=94
 top_panel_size=0
 message_visible=true
 keybar_visible=true
@@ -115,6 +116,7 @@ clipboard_paste=
 base_color=
 xterm-256color=
 color_terminals=
+tmux-256color=
 
 [Panels]
 show_mini_info=true
@@ -151,3 +153,9 @@ content_whole_words=false
 content_all_charsets=false
 ignore_dirs_enable=true
 ignore_dirs=
+
+[Panelize]
+Find *.orig after patching=find . -name \\*.orig -print
+Find SUID and SGID programs=find . \\( \\( -perm -04000 -a -perm /011 \\) -o \\( -perm -02000 -a -perm /01 \\) \\) -print
+Find rejects after patching=find . -name \\*.rej -print
+Modified git files=git ls-files --modified
