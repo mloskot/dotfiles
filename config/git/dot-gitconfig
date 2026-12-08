@@ -14,6 +14,8 @@
 	path = ~/.dotfiles/config/git/dot-gitconfig.linux.work
 [includeIf "gitdir:**/containers/**"]
 	path = ~/.dotfiles/config/git/dot-gitconfig.linux.work
+[includeIf "gitdir:**/tools/**"]
+	path = ~/.dotfiles/config/git/dot-gitconfig.linux.work
 [includeIf "gitdir:**/operators/**"]
 	path = ~/.dotfiles/config/git/dot-gitconfig.linux.work
 [include]
