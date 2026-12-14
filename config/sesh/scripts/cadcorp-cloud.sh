@@ -2,6 +2,13 @@
 CC_ENV="${1}"
 #export CC_ENV
 
+# Set terminal title using the ANSI escape sequence OSC 0.
+# Windows Terminal requires profile property suppressApplicationTitle set to false.
+set_terminal_title() {
+    printf '\e]0;%s\a' "$1"
+}
+set_terminal_title "cadcorp-cloud-${CC_ENV}"
+
 # Force Azure CLI with configuration path per single environment
 # https://learn.microsoft.com/en-us/cli/azure/azure-cli-configuration#cli-configuration-file
 if [ -n "${AZURE_CONFIG_DIR}" ]; then
