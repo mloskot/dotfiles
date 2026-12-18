@@ -1,7 +1,8 @@
 #!/bin/bash
 
-source /etc/lsb-release
-if [ "$DISTRIB_ID" != "Ubuntu" ]; then
+if [ "$(lsb_release -is 2>/dev/null)" = "Ubuntu" ]; then
+  echo "Running Ubuntu"
+else
   echo "Distribution $DISTRIB_ID is not supported"
   exit 1
 fi
