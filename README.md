@@ -9,25 +9,27 @@ Inspired by [Omakub](https://omakub.org) project.
 ```bash
 gh repo clone mloskot/dotfiles ~/.dotfiles
 cd ~/.dotfiles
-./install.sh
+# TODO: stow-based installation steps
 ```
 
-Successfully tested on fresh installations of Ubuntu 25.04 and 25.10.
-
-Successfully tested on upgraded installation from from 25.04 to 25.10 with `sudo do-release-upgrade -d`.
-
-> [!WARNING]
-> The upgrade to Ubuntu 25.10 removes Firefox installed from `.deb` package
-> and replaces it with Firefox installed with `snap`.
-> If you, like me, prefer the `.deb`-s, then after post-upgrade reboot don't run
-> Firefox but go to the App Center and uninstall Firefox there.
-> Finally, run `./install/desktop/app-firefox.sh` to install Firefox from `.deb`.
-
 Enjoy!
+
+## Structure
+
+Each top-level directory, with a few exceptions, is a  [stow package](https://www.gnu.org/software/stow/manual/stow.html#Terminology).
+
+The exceptions are:
+
+- [.config/](.config/)
+- [.github/](.github/)
+- [install/](install/)
+- [windows/](windows/)
 
 ## Contributing
 
 ```bash
-pipx install pre-commit
-pre-commit install
+mise trust
+mise intsall
+pre-commit install -c .config/pre-commit-config.yaml
+pre-commit run --all-files -c .config/pre-commit-config.yaml
 ```
