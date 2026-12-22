@@ -9,8 +9,12 @@ Inspired by [Omakub](https://omakub.org) project.
 ```bash
 gh repo clone mloskot/dotfiles ~/.dotfiles
 cd ~/.dotfiles
-# TODO: stow-based installation steps
+make stow
 ```
+
+Verify the stowed symbolic links with `make show-links`.
+
+Learn the available `make` targets with `make help`.
 
 Enjoy!
 
