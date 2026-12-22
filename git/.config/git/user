@@ -4,3 +4,10 @@
 	path = ~/.config/git/user.mloskot-nec
 [includeIf "gitdir:~/nec*/**"]
 	path = ~/.config/git/user.mloskot-nec
+
+[credential "https://github.com"]
+	helper =
+	helper = !/usr/bin/gh auth git-credential
+[credential "https://gist.github.com"]
+	helper =
+	helper = !/usr/bin/gh auth git-credential
