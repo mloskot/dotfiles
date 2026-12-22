@@ -8,6 +8,6 @@
 *.swp
 *.tar*
 *.zip
+*.local.*
 *secret*
 *token*
-*-lock.json
