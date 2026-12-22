@@ -1,4 +1,5 @@
 #!/bin/bash
+
 if ! command -v "httpie" >/dev/null; then
     return
 fi

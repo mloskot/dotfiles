@@ -1,5 +1,9 @@
 #!/bin/bash
 
+if ! command -v "git" >/dev/null; then
+    return
+fi
+
 GIT_EDITOR=nvim
 export GIT_EDITOR
 

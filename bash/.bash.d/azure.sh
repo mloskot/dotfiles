@@ -1,4 +1,5 @@
 #!/bin/bash
+
 if ! command -v "az" >/dev/null; then
     return
 fi

@@ -1,4 +1,5 @@
 #!/bin/bash
+
 if ! command -v "docker" >/dev/null; then
     return
 fi

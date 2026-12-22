@@ -1,4 +1,5 @@
 #!/bin/bash
+
 if ! command -v kubectl > /dev/null; then
   return
 fi

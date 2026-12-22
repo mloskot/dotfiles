@@ -1,11 +1,12 @@
 #!/bin/bash
-if [[ -d $HOME/.atuin/bin ]]; then
-    PATH=$PATH:$HOME/.atuin/bin
-    export PATH
-fi
 
 if ! command -v "atuin" >/dev/null; then
     return
+fi
+
+if [[ -d $HOME/.atuin/bin ]]; then
+    PATH=$PATH:$HOME/.atuin/bin
+    export PATH
 fi
 
 export ATUIN_NOBIND="true"

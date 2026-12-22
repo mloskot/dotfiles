@@ -1,4 +1,9 @@
 #!/bin/bash
+
+if ! command -v "go" >/dev/null; then
+    return
+fi
+
 if [[ -d /opt/go ]]; then
     PATH=$PATH:/opt/go/bin
 elif [[ -d /usr/local/go/bin ]]; then

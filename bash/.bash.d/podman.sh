@@ -1,4 +1,5 @@
 #!/bin/bash
+
 if ! command -v "podman" >/dev/null; then
     return
 fi
