@@ -22,11 +22,11 @@ _darcs
 \#.*\#       # emacs autosave files
 
 ^/README.*
-^/LICENSE.*
+^/LICENSE*
 ^/COPYING
 
 # Custom ignore list
 \.stowrc
-^/atuin
-^/superfile
-^/tmux
+^/config
+^/install
+^/windows

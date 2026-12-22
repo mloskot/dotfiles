@@ -4,6 +4,5 @@
 	signingkey = BB2AC1F2
 [commit]
 	gpgSign = false
-
 [github]
 	user = mloskot
