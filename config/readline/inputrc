@@ -1,0 +1,46 @@
+$include /etc/inputrc
+
+# Source: https://www.topbug.net/blog/2017/07/31/inputrc-for-humans/
+
+# Disable bell sound
+set bell-style none
+
+# Show all matches on the first Tab if completion is ambiguous (no double-Tab)
+set show-all-if-ambiguous on
+
+# Show matches immediately even when no prefix characters can be inserted
+set show-all-if-unmodified on
+
+# Cycle forward through completion matches on repeated Tab presses
+TAB: menu-complete
+"\e[Z": menu-complete-backward
+
+# Cycle backward through completion matches with Shift+Tab
+"\e[Z": menu-complete-backward
+
+# Color completed filenames using LS_COLORS
+set colored-stats on
+
+# Append type indicators (like /, *, @) to completion listings
+set visible-stats on
+
+# Append a trailing slash to symlinked directories
+set mark-symlinked-directories on
+
+# Ignore case when matching completions
+set completion-ignore-case on
+
+# Treat hyphens and underscores as equivalent during completion
+set completion-map-case on
+
+# Collapse shared prefix longer than 3 characters into an ellipsis (...)
+set completion-prefix-display-length 3
+
+# Never prompt with "Display all N possibilities?" (-1 disables the prompt)
+set completion-query-items -1
+
+# Disable paging prompts when completion lists exceed one screen
+set page-completions off
+
+# Do not to put terminal into bracketed paste mode, see https://superuser.com/a/1721452
+set enable-bracketed-paste off
