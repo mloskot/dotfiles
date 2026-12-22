@@ -1,10 +1,13 @@
 # ~/.config/tmux/tmux.conf
 
 ## Install
-Once everything has been installed it's time to run TPM, install first:
+
+Install [Tmux Plugin Manager (TPM)](https://github.com/tmux-plugins/tpm):
+
 ```bash
 git clone https://github.com/tmux-plugins/tpm ~/.tmux/plugins/tpm
 ```
 
 ## Run
-`Ctrl+I`
+
+`Ctrl+a Shift+i`
