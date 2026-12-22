@@ -1,8 +1,0 @@
-[user]
-	name = Mateusz Łoskot
-	email = mateusz@loskot.net
-	signingkey = BB2AC1F2
-[commit]
-	gpgSign = true
-[credential]
-	helper = manager

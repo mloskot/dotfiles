@@ -1,0 +1,57 @@
+[include]
+	path = ~/.config/git/user
+[include]
+	path = ~/.config/git/aliases
+[core]
+	editor = \"code\" --wait
+	longpaths = true
+	fsmonitor = false
+	untrackedcache = false
+	symlinks = true
+[color]
+	branch = auto
+	diff = auto
+	status = auto
+	ui = auto
+[color "branch"]
+	current = yellow reverse
+	local = yellow
+	remote = green
+[color "diff"]
+	meta = yellow bold
+	frag = magenta bold
+	old = red bold
+	new = green bold
+[color "status"]
+	header = normal
+	added = red
+	updated = green
+	changed = red
+	untracked = red
+	nobranch = red
+[delta]
+	navigate = true
+	line-numbers = true
+	syntax-theme = base16
+[diff]
+	colorMoved = default
+[diff "exif"]
+	textconv = exiftool
+	cachetextconv = true
+[fetch]
+	prune = true
+[filter "lfs"]
+	clean = git-lfs clean -- %f
+	smudge = git-lfs smudge -- %f
+	process = git-lfs filter-process
+	required = true
+[init]
+	defaultBranch = main
+[merge]
+	conflictstyle = diff3
+[pull]
+	rebase = true
+[safe]
+	directory = *
+[submodule]
+	fetchJobs = 8

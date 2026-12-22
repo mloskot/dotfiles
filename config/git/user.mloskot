@@ -1,6 +1,6 @@
 [user]
 	name = Mateusz Łoskot
-	email = mateusz.loskot@necsws.com
+	email = mateusz@loskot.net
 	signingkey = BB2AC1F2
 [commit]
 	gpgSign = false
@@ -10,3 +10,5 @@
 [credential "https://gist.github.com"]
 	helper =
 	helper = !/usr/bin/gh auth git-credential
+[github]
+	user = mloskot

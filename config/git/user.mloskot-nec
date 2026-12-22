@@ -1,6 +1,6 @@
 [user]
 	name = Mateusz Łoskot
-	email = mateusz@loskot.net
+	email = mateusz.loskot@necsws.com
 	signingkey = BB2AC1F2
 [commit]
 	gpgSign = false
@@ -10,9 +10,5 @@
 [credential "https://gist.github.com"]
 	helper =
 	helper = !/usr/bin/gh auth git-credential
-[include]
-	path = ~/alias_basic.gitconfig
-	path = ~/alias_ignore.gitconfig
-	path = ~/alias_log.gitconfig
-	path = ~/alias_tree.gitconfig
-	path = ~/alias_misc.gitconfig
+[github]
+	user = mloskot-nec

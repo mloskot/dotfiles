@@ -1,0 +1,6 @@
+[includeIf "gitdir:~/**"]
+	path = ~/.config/git/user.mloskot
+[includeIf "gitdir:**/cadcorp*/**"]
+	path = ~/.config/git/user.mloskot-nec
+[includeIf "gitdir:~/nec*/**"]
+	path = ~/.config/git/user.mloskot-nec
