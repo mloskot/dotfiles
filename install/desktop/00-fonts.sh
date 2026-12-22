@@ -5,7 +5,7 @@ source ~/.dotfiles/log.sh "${BASH_SOURCE[0]}"
 mkdir -p ~/.local/share/fonts
 pushd /tmp
 
-pkgs=(0xProto CascadiaMono)
+pkgs=(0xProto CascadiaMono UbuntuMono)
 for pkg in "${pkgs[@]}"; do
   echolog "Installing font: ${pkg}"
   rm -rf "${pkg}.zip" "${pkg}"
