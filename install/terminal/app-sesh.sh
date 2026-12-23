@@ -14,6 +14,3 @@ rm -f sesh.tar.gz
 installed_cmd="$(command -v sesh)"
 installed_ver="$(sesh --version)"
 echolog "Installed ${installed_cmd} ${installed_ver}"
-
-echolog "Installing ~/.config/sesh"
-[[ ! -L ~/.config/sesh ]] && ln -s ~/.dotfiles/config/sesh ~/.config/sesh || true

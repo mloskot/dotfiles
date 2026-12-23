@@ -17,6 +17,3 @@ fi
 installed_cmd="$(command -v fastfetch)"
 installed_ver="$(fastfetch --version)"
 echolog "Installed ${installed_cmd} ${installed_ver}"
-
-echolog "Installing ~/.config/fastfetch"
-[[ ! -L ~/.config/fastfetch ]] && ln -s ~/.dotfiles/config/fastfetch ~/.config/fastfetch || true

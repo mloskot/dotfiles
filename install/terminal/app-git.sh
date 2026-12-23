@@ -15,6 +15,3 @@ fi
 installed_cmd="$(command -v git)"
 installed_ver="$(git --version)"
 echolog "Installed ${installed_cmd} ${installed_ver}"
-
-echolog "Installing ~/.gitconfig"
-[[ ! -L ~/.gitconfig ]] && ln -s ~/.dotfiles/config/git/dot-gitconfig ~/.gitconfig || true

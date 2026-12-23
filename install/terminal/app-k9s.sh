@@ -20,14 +20,6 @@ installed_cmd="$(command -v k9s)"
 installed_ver="$(k9s version)"
 echolog "Installed ${installed_cmd} ${installed_ver}"
 
-mkdir -p ~/.config/k9s
-echolog "Installing ~/.config/k9s/aliases.yaml"
-[[ ! -L ~/.config/k9s/aliases.yaml ]] && ln -s ~/.dotfiles/config/k9s/aliases.yaml ~/.config/k9s/aliases.yaml || true
-echolog "Installing ~/.config/k9s/config.yaml"
-[[ ! -L ~/.config/k9s/config.yaml ]] && ln -s ~/.dotfiles/config/k9s/config.yaml ~/.config/k9s/config.yaml || true
-echolog "Installing ~/.config/k9s/views.yaml"
-[[ ! -L ~/.config/k9s/views.yaml ]] && ln -s ~/.dotfiles/config/k9s/views.yaml ~/.config/k9s/views.yaml || true
-
 echolog "Installing Catppuccing for K9s"
 K9S_SKINS="${XDG_CONFIG_HOME:-$HOME/.config}/k9s/skins"
 mkdir -p "$K9S_SKINS"

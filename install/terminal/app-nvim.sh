@@ -20,9 +20,6 @@ installed_cmd="$(command -v nvim)"
 installed_ver="$(nvim --version)"
 echolog "Installed ${installed_cmd} ${installed_ver}"
 
-echolog "Installing ~/.config/nvim"
-[[ ! -L ~/.config/nvim ]] && ln -s ~/.dotfiles/config/nvim ~/.config/nvim || true
-
 echolog "Symlinking vi and vim to nvim"
 [[ ! -L ~/.local/bin/vi ]] && ln -s /opt/nvim-linux-x86_64/bin/nvim ~/.local/bin/vi || true
 [[ ! -L ~/.local/bin/vim ]] && ln -s /opt/nvim-linux-x86_64/bin/nvim ~/.local/bin/vim || true

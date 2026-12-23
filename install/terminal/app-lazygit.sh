@@ -22,7 +22,3 @@ rm -f lazygit.tar.gz
 installed_cmd="$(command -v lazygit)"
 installed_ver="$(lazygit --version)"
 echolog "Installed ${installed_cmd} ${installed_ver}"
-
-echolog "Installing ~/.config/lazygit/config.yaml"
-mkdir -p ~/.config/lazygit
-[[ ! -L ~/.config/lazygit/config.yaml ]] && ln -s ~/.dotfiles/config/lazygit/config.yaml ~/.config/lazygit/config.yaml || true

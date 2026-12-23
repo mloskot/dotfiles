@@ -27,10 +27,3 @@ if ! command -v "code" &>/dev/null; then
 fi
 
 code --version
-
-mkdir -p ~/.config/Code/User
-
-echolog "Installing ~/.config/Code/User/settings.json"
-[[ ! -L ~/.config/Code/User/settings.json ]] && ln -s ~/.dotfiles/config/vscode/settings.jsonc ~/.config/Code/User/settings.json || true
-echolog "Installing ~/.config/Code/User/keybindings.json"
-[[ ! -L ~/.config/Code/User/keybindings.json ]] && ln -s ~/.dotfiles/config/vscode/keybindings.jsonc ~/.config/Code/User/keybindings.json || true
