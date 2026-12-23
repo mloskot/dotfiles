@@ -2,9 +2,11 @@
 
 This is Okontu (Okonomi Ubuntu) with opinionated collection of dotfiles
 and installers for Ubuntu Linux.
-Inspired by [Omakub](https://omakub.org) project.
+Inspired by [Omakub](https://omakub.org) project and [other dotfiles collections](#credits).
 
 ## Using
+
+Run [GNU Stow](https://www.gnu.org/software/stow/) to create symbolic links for the dotfiles:
 
 ```bash
 gh repo clone mloskot/dotfiles ~/.dotfiles
@@ -14,7 +16,7 @@ make stow
 
 Verify the stowed symbolic links with `make show-links`.
 
-Learn the available `make` targets with `make help`.
+Run `make help` to learn available commands for managing the dotfiles with GNU Stow.
 
 Enjoy!
 

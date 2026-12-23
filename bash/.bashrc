@@ -27,6 +27,8 @@ shopt -s histappend
 
 # Append to the history file, don't overwrite it
 shopt -s histappend
+
+# History control settings
 HISTCONTROL=erasedups # ignoreboth
 HISTSIZE=5000
 HISTFILESIZE=5000
