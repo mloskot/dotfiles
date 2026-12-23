@@ -1,2 +1,5 @@
+[env]
+GH_CONFIG_DIR = "{% set gh_dir = env.HOME ~ '/.config/gh.mloskot' %}{% if gh_dir is dir %}{{ gh_dir }}{% endif %}"
+
 [tools]
 pre-commit = 'latest'
