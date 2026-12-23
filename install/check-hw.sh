@@ -5,7 +5,7 @@
 # - Dell Precision T7xxx
 # - WSL
 
-source ~/.dotfiles/log.sh
+source ~/.dotfiles/install/log.sh
 
 if ! command -v "jq" >/dev/null; then
     sudo apt update -y && sudo apt install -y jq

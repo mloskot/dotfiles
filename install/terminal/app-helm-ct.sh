@@ -1,6 +1,6 @@
 #!/bin/bash
-source ~/.dotfiles/err.sh "${BASH_SOURCE[0]}"
-source ~/.dotfiles/log.sh "${BASH_SOURCE[0]}"
+source ~/.dotfiles/install/err.sh "${BASH_SOURCE[0]}"
+source ~/.dotfiles/install/log.sh "${BASH_SOURCE[0]}"
 
 VERSION=$(curl -s "https://api.github.com/repos/helm/chart-testing/releases/latest" | grep -Po '"tag_name":\s*"v?\K[0-9.]+')
 

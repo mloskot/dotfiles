@@ -1,6 +1,6 @@
 #!/bin/bash
-source ~/.dotfiles/err.sh "${BASH_SOURCE[0]}"
-source ~/.dotfiles/log.sh "${BASH_SOURCE[0]}"
+source ~/.dotfiles/install/err.sh "${BASH_SOURCE[0]}"
+source ~/.dotfiles/install/log.sh "${BASH_SOURCE[0]}"
 
 if ! command -v "python3" &>/dev/null; then
   echolog "Installing Python 3"

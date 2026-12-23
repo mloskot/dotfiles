@@ -1,6 +1,6 @@
 #!/bin/bash
 
-source ~/.dotfiles/log.sh
+source ~/.dotfiles/install/log.sh
 
 if [ ! -f /etc/os-release ]; then
   echoerr "Unable to determine OS. /etc/os-release file not found."

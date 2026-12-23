@@ -1,5 +1,5 @@
 #!/bin/bash
-source ~/.dotfiles/err.sh "${BASH_SOURCE[0]}"
+source ~/.dotfiles/install/err.sh "${BASH_SOURCE[0]}"
 set -x
 sudo apt-get -y update
 sudo apt-get -y upgrade

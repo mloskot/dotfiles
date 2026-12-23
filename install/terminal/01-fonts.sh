@@ -1,9 +1,9 @@
 #!/bin/bash
-source ~/.dotfiles/err.sh "${BASH_SOURCE[0]}"
-source ~/.dotfiles/log.sh "${BASH_SOURCE[0]}"
+source ~/.dotfiles/install/err.sh "${BASH_SOURCE[0]}"
+source ~/.dotfiles/install/log.sh "${BASH_SOURCE[0]}"
 
 mkdir -p ~/.local/share/fonts
-pushd /tmp
+pushd /tmp || exit 1
 
 pkgs=(0xProto CascadiaMono UbuntuMono)
 for pkg in "${pkgs[@]}"; do
@@ -11,13 +11,13 @@ for pkg in "${pkgs[@]}"; do
   rm -rf "${pkg}.zip" "${pkg}"
   curl -OL "https://github.com/ryanoasis/nerd-fonts/releases/latest/download/${pkg}.zip"
   unzip "${pkg}.zip" -d "${pkg}"
-  pushd "${pkg}"
+  pushd "${pkg}" || exit 1
   mv ./*.ttf ~/.local/share/fonts
-  popd
+  popd || exit 1
   rm -rf "${pkg}.zip" "${pkg}"
 done
 
-popd
+popd || exit 1
 
 fc-cache
 
