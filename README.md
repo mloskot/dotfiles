@@ -37,3 +37,14 @@ mise intsall
 pre-commit install -c .config/pre-commit-config.yaml
 pre-commit run --all-files -c .config/pre-commit-config.yaml
 ```
+
+## Credits
+
+Thanks for the helpful snippets and solutions, the videos on cool tools, and the overall inspiration!
+
+- [Chris](https://github.com/typecraft-dev/dotfiles) aka Typecraft
+- [Elliott](https://github.com/elliottminns/dotfiles) aka Dreams of Autonomy / Code
+- [Josean](https://github.com/josean-dev/dev-environment-files)
+- [Julie](https://github.com/juliamertz/dotfiles)
+- [Omer](https://github.com/omerxx/dotfiles) aks DevOps Toolbox
+- [Sam](https://github.com/smnatale/dotfiles)
