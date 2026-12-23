@@ -3,6 +3,8 @@
 # Exit early if this shell is not interactive (avoids breaking scp/sftp/scripts)
 [[ $- != *i* ]] && return
 
+# Disable TAB completion on an empty prompt (Bash 4+)
+shopt -s no_empty_cmd_completion
 # Only complete if there is already text on the current line
 #bind '"\t": menu-complete'
 # Insert a literal tab instead of triggering completion
