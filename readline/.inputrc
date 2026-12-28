@@ -11,8 +11,13 @@ set show-all-if-ambiguous on
 # Show matches immediately even when no prefix characters can be inserted
 set show-all-if-unmodified on
 
+# Use Tab for completion. It inserts one complete match. Each Tab cycles to the next match; it does not normally list them.
+#TAB: menu-complete
+
+# Use Tab for completion. It inserts the common prefix. Multiple matches are listed according to show-all-if-* settings. 
+TAB: complete
+
 # Cycle forward through completion matches on repeated Tab presses
-TAB: menu-complete
 "\e[Z": menu-complete-backward
 
 # Cycle backward through completion matches with Shift+Tab
