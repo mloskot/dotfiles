@@ -19,6 +19,9 @@ done
 
 popd || exit 1
 
+echolog "Installing font: JetBrains Mono"
+curl -fsSL https://raw.githubusercontent.com/JetBrains/JetBrainsMono/master/install_manual.sh | bash
+
 fc-cache
 
 default_font="0xProto Nerd Font Mono"
