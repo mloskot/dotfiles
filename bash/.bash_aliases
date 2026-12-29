@@ -49,9 +49,9 @@ fi
 
 ### File finding and navigating (see .bash.d/zoxide.sh)
 cx() { cd "$@" && l; }
-fcd() { cd "$(find . -type d -not -path '*/.*' | fzf)" && l; }
+fcd() { cd "$(find . -type d -not -path '*/.git/*' | fzf)" && l; }
 f() { find . -type f -not -path '*/.*' | fzf | pbcopy; }
-fv() { nvim "$(find . -type f -not -path '*/.*' | fzf)"; }
+fv() { nvim "$(find . -type f -not -path '*/.git/*' | fzf)"; }
 
 ### File managers
 alias mc='mc --nosubshell'
