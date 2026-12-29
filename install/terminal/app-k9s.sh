@@ -1,5 +1,5 @@
 #!/bin/bash
-source ~/.dotfiles/backup.sh
+source ~/.dotfiles/install/backup.sh
 backup_file ~/.config/k9s/aliases.yaml
 backup_file ~/.config/k9s/config.yaml
 backup_file ~/.config/k9s/views.yaml

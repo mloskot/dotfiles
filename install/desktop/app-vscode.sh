@@ -1,5 +1,5 @@
 #!/bin/bash
-source ~/.dotfiles/backup.sh
+source ~/.dotfiles/install/backup.sh
 backup_file ~/.config/Code/User/keybindings.json
 backup_file ~/.config/Code/User/settings.json
 

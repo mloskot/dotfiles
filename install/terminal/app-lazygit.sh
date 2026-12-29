@@ -1,5 +1,5 @@
 #!/bin/bash
-source ~/.dotfiles/backup.sh
+source ~/.dotfiles/install/backup.sh
 backup_file ~/.config/lazygit/config.yaml
 
 source ~/.dotfiles/install/err.sh "${BASH_SOURCE[0]}"
