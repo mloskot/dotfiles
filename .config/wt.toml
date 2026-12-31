@@ -1,0 +1,68 @@
+# # Project Configuration
+#
+# Project configuration lets teams share repository-specific settings — hooks, dev server URLs, and other defaults. The file lives in `.config/wt.toml` and is typically checked into version control.
+#
+# To create a starter file with commented-out examples, run `wt config create --project`.
+#
+# To keep a repository's project config out of the repository, point `project-config` (https://worktrunk.dev/config/#private-project-config) in user config at a file of your own.
+#
+# ## Project hooks
+#
+# Project hooks apply to this repository only. See `wt hook` (https://worktrunk.dev/hook/) for hook types, execution order, and examples.
+#
+# pre-start = "npm ci"
+# post-start = "npm run dev"
+# pre-merge = "npm test"
+#
+# ## Dev server URL
+#
+# URL column in `wt list` (dimmed when port not listening). Supports the same
+# variables as custom columns (https://worktrunk.dev/config/#custom-columns) (`branch`, `repo`,
+# `worktree_name`, `vars.*`, `git.branch.*`, …):
+#
+# [list]
+# url = "http://localhost:{{ branch | hash_port }}"
+#
+# ## Forge platform
+#
+# The forge is read from the remote's hostname: any host carrying `github`, `gitlab`, or `gitea` anywhere in it, plus the Azure DevOps service domains. Name the forge explicitly for a host carrying none of those, such as a Forgejo instance at `forge.example.com`:
+#
+[forge]
+platform = "github"  # or "gitlab", "gitea" (experimental), "azure-devops" (experimental)
+#
+# `gh` and `glab` find the forge host from the remote URL, following an SSH host alias to its `HostName` in `~/.ssh/config`. CI status for a GitHub branch without a PR is the exception: it reaches a GitHub Enterprise host only when the remote URL names that host and `gh` is logged in there.
+#
+# When many repositories share one self-hosted host, name it once in user config with a pattern-keyed `[projects]` entry (https://worktrunk.dev/config/#user-project-specific-settings) instead of repeating this block in each repo. A repository's own `[forge]` still wins.
+#
+# ## Commit-message append
+#
+# `template-append` adds project-wide conventions to the LLM commit and squash prompts, shared so every teammate's LLM sees the same style guide:
+#
+# [commit.generation]
+# template-append = """
+# - Use conventional commits (feat:, fix:, docs:, …)
+# - Reference the relevant issue ID in the body
+# """
+#
+# The first time the fragment is used (and whenever it changes), `wt` prompts the user to approve it — the same one-shot gate as project-defined hooks. Only `template-append` is honored from the project file; the LLM command and the main prompt template stay in user config (https://worktrunk.dev/config/). See the LLM commits guide (https://worktrunk.dev/llm-commits/#appending-to-the-prompt) for how the fragment renders.
+#
+# ## Copy-ignored excludes
+#
+# Include patterns, additional excludes, and copy-on-write settings for `wt step copy-ignored`:
+#
+# [step.copy-ignored]
+# include = [".env", "node_modules/", "target/"]   # Used in place of .worktreeinclude
+# exclude = [".cache/", ".turbo/"]
+# reflink-only = false   # Skip copying when copy-on-write reflinks are not supported
+#
+# Built-in excludes (VCS metadata and tool-state directories) always apply; the `wt step copy-ignored` docs (https://worktrunk.dev/step/#wt-step-copy-ignored) list them. User config and project config exclusions are combined; for `include` and `reflink-only`, user config overrides project config.
+#
+# ## Project aliases
+#
+# Command templates that run as `wt <name>`. See the Extending Worktrunk guide (https://worktrunk.dev/extending/#aliases) for usage and flags.
+#
+# [aliases]
+# deploy = "make deploy BRANCH={{ branch }}"
+# url = "echo http://localhost:{{ branch | hash_port }}"
+#
+# Aliases defined here are shared with teammates. For personal aliases, use the user config (https://worktrunk.dev/config/#user-aliases) `[aliases]` section instead.
